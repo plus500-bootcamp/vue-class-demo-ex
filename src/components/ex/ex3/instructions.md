@@ -23,7 +23,8 @@ Rewrite using `<script setup lang="ts">`.
 Ensure all refs have proper generic types:
 - `ref<User | null>` for user data
 - `ref<boolean>` for loading state
-- `ref<number>` for counter and intervalId
+- `ref<number>` for counter
+- `ref<ReturnType<typeof setInterval>` for intervalId
 
 ### Task 5: Build the Template
 Display:
